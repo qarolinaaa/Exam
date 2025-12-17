@@ -1,0 +1,14 @@
+C:\Users\Karolina\Desktop\Exam_Bilet31\bin\Debug\net9.0\Exam_Bilet31.exe
+C:\Users\Karolina\Desktop\Exam_Bilet31\bin\Debug\net9.0\Exam_Bilet31.deps.json
+C:\Users\Karolina\Desktop\Exam_Bilet31\bin\Debug\net9.0\Exam_Bilet31.runtimeconfig.json
+C:\Users\Karolina\Desktop\Exam_Bilet31\bin\Debug\net9.0\Exam_Bilet31.dll
+C:\Users\Karolina\Desktop\Exam_Bilet31\bin\Debug\net9.0\Exam_Bilet31.pdb
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\Exam_Bilet31.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\Exam_Bilet31.AssemblyInfoInputs.cache
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\Exam_Bilet31.AssemblyInfo.cs
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\Exam_Bilet31.csproj.CoreCompileInputs.cache
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\Exam_Bilet31.dll
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\refint\Exam_Bilet31.dll
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\Exam_Bilet31.pdb
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\Exam_Bilet31.genruntimeconfig.cache
+C:\Users\Karolina\Desktop\Exam_Bilet31\obj\Debug\net9.0\ref\Exam_Bilet31.dll
